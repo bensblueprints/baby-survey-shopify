@@ -1,0 +1,1 @@
+{"id":"/assets/app-bbqckff6.js","path":"/assets/app-bbqckff6.js","sha":"c0e1de915237d5064c69184c04fdb6faed922e5d","mime_type":"application/javascript","size":12927,"site_id":"1ff38b54-c008-4915-81e6-39258ada9082","deploy_id":"698f6a11fcaa765a323dbf76"}

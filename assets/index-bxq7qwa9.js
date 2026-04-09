@@ -1,0 +1,1 @@
+{"id":"/assets/index-bxq7qwa9.js","path":"/assets/index-bxq7qwa9.js","sha":"abb846c8b5b034854ae66df2e4d186bde1da2444","mime_type":"application/javascript","size":596856,"site_id":"1ff38b54-c008-4915-81e6-39258ada9082","deploy_id":"698f6a11fcaa765a323dbf76"}

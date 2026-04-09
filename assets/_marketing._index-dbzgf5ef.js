@@ -1,0 +1,1 @@
+{"id":"/assets/_marketing._index-dbzgf5ef.js","path":"/assets/_marketing._index-dbzgf5ef.js","sha":"b48eefcbacb6bea2b8227975fd4f42830a40ce08","mime_type":"application/javascript","size":20874,"site_id":"1ff38b54-c008-4915-81e6-39258ada9082","deploy_id":"698f6a11fcaa765a323dbf76"}

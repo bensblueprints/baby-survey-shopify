@@ -1,0 +1,1 @@
+{"id":"/assets/single-fetch-c9h1v9m1.js","path":"/assets/single-fetch-c9h1v9m1.js","sha":"515a5fa33d9a706d5471d177941d5f9d32029f17","mime_type":"application/javascript","size":221009,"site_id":"1ff38b54-c008-4915-81e6-39258ada9082","deploy_id":"698f6a11fcaa765a323dbf76"}

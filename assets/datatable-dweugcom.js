@@ -1,0 +1,1 @@
+{"id":"/assets/datatable-dweugcom.js","path":"/assets/datatable-dweugcom.js","sha":"4e8bd546ffdab6ccf728c5eede2c64b759d05221","mime_type":"application/javascript","size":22216,"site_id":"1ff38b54-c008-4915-81e6-39258ada9082","deploy_id":"698f6a11fcaa765a323dbf76"}

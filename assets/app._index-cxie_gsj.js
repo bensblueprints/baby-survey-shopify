@@ -1,0 +1,1 @@
+{"id":"/assets/app._index-cxie_gsj.js","path":"/assets/app._index-cxie_gsj.js","sha":"16cdec477f0438c4ab81a3b230a2f7522fc0fb45","mime_type":"application/javascript","size":9123,"site_id":"1ff38b54-c008-4915-81e6-39258ada9082","deploy_id":"698f6a11fcaa765a323dbf76"}

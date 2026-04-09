@@ -1,0 +1,1 @@
+{"id":"/assets/app.settings-ri9b_5pr.js","path":"/assets/app.settings-ri9b_5pr.js","sha":"b662a3d4bc0b061ab95c6105ed3e0e13238addc7","mime_type":"application/javascript","size":2608,"site_id":"1ff38b54-c008-4915-81e6-39258ada9082","deploy_id":"698f6a11fcaa765a323dbf76"}

@@ -1,0 +1,1 @@
+{"id":"/assets/root-bpaxcodt.js","path":"/assets/root-bpaxcodt.js","sha":"3cdf66d177cf16d33b8d35ba45dad983fd0a4cec","mime_type":"application/javascript","size":1714,"site_id":"1ff38b54-c008-4915-81e6-39258ada9082","deploy_id":"698f6a11fcaa765a323dbf76"}

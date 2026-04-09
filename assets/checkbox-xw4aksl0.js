@@ -1,0 +1,1 @@
+{"id":"/assets/checkbox-xw4aksl0.js","path":"/assets/checkbox-xw4aksl0.js","sha":"9ca395ede1cbf5cacd23588ebaea899a357afb79","mime_type":"application/javascript","size":4335,"site_id":"1ff38b54-c008-4915-81e6-39258ada9082","deploy_id":"698f6a11fcaa765a323dbf76"}

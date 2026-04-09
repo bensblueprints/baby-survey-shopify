@@ -1,0 +1,1 @@
+{"id":"/assets/app.products-gsd0s5hg.js","path":"/assets/app.products-gsd0s5hg.js","sha":"ec2fc0128c9c769f6971b42c6646e51103c54eed","mime_type":"application/javascript","size":4438,"site_id":"1ff38b54-c008-4915-81e6-39258ada9082","deploy_id":"698f6a11fcaa765a323dbf76"}
